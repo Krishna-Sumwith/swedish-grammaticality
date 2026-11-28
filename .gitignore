@@ -1,0 +1,15 @@
+.cache/
+.venv/
+__pycache__/
+.pytest_cache/
+data/prepared/
+runs/
+checkpoints/
+scores.jsonl
+tmp/
+*.tmp
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+pytorch_model*.bin
