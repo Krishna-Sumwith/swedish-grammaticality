@@ -6,7 +6,7 @@ Fine-tuned AI Sweden ModernBERT-base with one output logit. The prediction CLI a
 
 Use Python 3.12. The training runs used Windows and PyTorch 2.6.0 with CUDA 11.8. In a clean environment, install the CUDA build first if reproducing the GPU run.
 
-```console
+```
 python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu118
 python -m pip install -r requirements.txt
 ```
@@ -15,7 +15,7 @@ For CPU inference, use the CPU index (`https://download.pytorch.org/whl/cpu`) fo
 
 ## Reproduce training
 
-```console
+```
 python prepare_data.py
 python train.py --target binary --output runs/binary
 python train.py --target graded --output runs/graded
