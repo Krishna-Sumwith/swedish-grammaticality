@@ -33,7 +33,7 @@ The binary run was selected. Both runs ordered 12 of 12 triplets correctly. On t
 
 ## Predict
 
-Place the selected checkpoint at `runs/submission`, or set `MODEL_ID` and `REVISION` in `predict.py` to the published Hugging Face model ID and full commit SHA. The required invocation then works from the repository root.
+`predict.py` already pins the published Hugging Face checkpoint. Run the command below from the repository root. The first run downloads the model automatically.
 
 ```console
 python predict.py --input test.jsonl --output scores.jsonl
@@ -63,11 +63,10 @@ python evaluate_aggregation.py --output runs/inference-aggregation.json
 
 Full-passage scoring retained the best development ROC-AUC (0.90320), correctly ordered all 12 triplets, and had the largest clean-versus-single-error gap on the late-passage probe (0.09454). Sentence minimum, the 50:50 minimum/full blend, and the 70:30 minimum/mean blend all fell below that gap and lowered dev ROC-AUC. They were screened out before the public test.
 
-## Publish the artifacts
+## Published artifacts
 
-Run the [PowerShell release script](release.ps1) to check the local artifacts, then follow the [release guide](PUBLISH.md) to publish with `-Publish`, pin the model revision, and verify the public checkpoint from a fresh clone.
-
-The `.cache`, `runs`, and `data/prepared` directories are excluded from Git. Publish the checkpoint and prepared data on Hugging Face.
+- [Fine-tuned Swedish grammaticality model](https://huggingface.co/Sumwith/swedish-grammaticality)
+- [Prepared DaLAJ-GED training dataset](https://huggingface.co/datasets/Sumwith/swedish-grammaticality-data)
 
 ## Sources
 
