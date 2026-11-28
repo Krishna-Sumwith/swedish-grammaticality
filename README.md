@@ -35,7 +35,7 @@ The binary run was selected. Both runs ordered 12 of 12 triplets correctly. On t
 
 `predict.py` already pins the published Hugging Face checkpoint. Run the command below from the repository root. The first run downloads the model automatically.
 
-```console
+```
 python predict.py --input test.jsonl --output scores.jsonl
 ```
 
@@ -47,7 +47,7 @@ Use `data/smoke.jsonl` as a quick input check. It exercises Swedish characters, 
 
 Check out the organizer's starter repository at commit `a3f4f81b16694473f528975f20939e4ca586c88a`, then point its evaluator at this repository. This command assumes the starter repository is at `.cache/organizer`.
 
-```console
+```
 python .cache/organizer/evaluate.py --repo . --input .cache/organizer/data/test.jsonl --labels .cache/organizer/data/test_labels.jsonl --output scores.jsonl
 ```
 
@@ -57,7 +57,7 @@ On DaLAJ dev, sorting reduced padded tokens by 27%. The longest row was 115 toke
 
 Reproduce the fixed sentence-aggregation comparison without training or consulting the public test labels.
 
-```console
+```
 python evaluate_aggregation.py --output runs/inference-aggregation.json
 ```
 
